@@ -1,0 +1,23 @@
+body{
+    color:#322525;
+    font-family:'Courier New', Courier, monospace;
+    font-size:18px;
+}
+
+.container { 
+    margin:auto;
+    width: 80%;
+    margin-top: 75px;
+    padding: 20px;
+    border-radius: 15px;
+
+}
+.menu-item{
+    height: 50px;
+}
+.menu-item-bg{
+    background-color: rgb(254, 199, 79);
+}
+.text-justify{
+    text-align: justify;
+}

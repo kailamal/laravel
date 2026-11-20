@@ -1,0 +1,149 @@
+
+/* css styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    color: #000;
+    font-family:'Courier New', 'Courier New', Courier, monospace;
+    font-size: 18px;
+   
+
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.Container { 
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: rgb(244, 202, 209);
+}
+.profile{
+    font-size: 30px;
+}
+
+.img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 300px;
+    width: 200px;
+    height: 200px;
+}
+
+.center{
+     text-align: center;
+     font-weight: bold;
+     front-family: 'Poppins', sans-serif;
+}
+.textname{
+    font-size: 30px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+
+.name{
+    text-align: center;
+    color: #eb1093;
+}
+.container1 { 
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    height: 150px;
+    margin-top: 20px;
+}
+.container2 { 
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    height: 150px;
+    margin-top: 20px;
+}
+
+.aboutme{
+    font-size: 30px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+
+}
+
+.BIOT{
+    text-align: justify;
+    front-family: 'Poppins', sans-serif;
+    font-size: 20px;
+
+   
+}
+
+.hobby{
+    text-align: center;
+    font-style: bold;
+}
+
+.btn{
+    line-height: 2;
+    font-size: 15px;
+    border: 1px solid black;
+    border-radius: 4px;
+    font-weight: bold;
+
+}
+
+.btn-shatgpt{
+    background-color: #191212;
+      color: #000;
+    
+}
+
+.btn-shatgpt:hover{
+     background-color: #be1414;
+      color: #030000;
+}
+
+.btn-shatgemini{
+    background-color: #100e0e;
+    color: #000;
+    
+}
+
+.btn-shatgemini:hover{
+     background-color: #1cff73;
+    color: #000;
+}
+
+.btn-tiktak{
+    background-color: #0f0e11;
+    color: #000;
+    
+}
+
+.btn-tiktak:hover{
+     background-color: #8e25ff;
+    color: #000;
+}
