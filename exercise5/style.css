@@ -1,0 +1,219 @@
+﻿:root {
+    --cream: #fbf4e8;
+    --paper: #fffdf8;
+    --espresso: #2f1c16;
+    --cocoa: #69473b;
+    --cinnamon: #973e25;
+    --line: #e5d5c5;
+}
+
+body {
+    background: var(--cream);
+    color: var(--espresso);
+    font-family: system-ui, sans-serif;
+    line-height: 1.65;
+}
+
+.navbar.bg-dark,
+footer.bg-dark {
+    --bs-dark-rgb: 47, 28, 22;
+}
+
+.navbar {
+    padding-block: 0.85rem;
+}
+
+.club-nav {
+    max-width: 1320px;
+}
+
+.club-links .nav-link {
+    padding-inline: 0.65rem;
+    border-radius: 0.4rem;
+}
+
+.club-links .nav-link:hover {
+    background: rgb(255 255 255 / 14%);
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-size: clamp(1.85rem, 4vw, 2.5rem);
+}
+
+#about {
+    padding: clamp(2rem, 7vw, 5.5rem) clamp(1rem, 5vw, 4rem);
+    background: radial-gradient(ellipse at top right, #f7d2a7, transparent 65%), #f3e1ca;
+    border: 1px solid var(--line);
+    border-radius: 1.5rem;
+}
+
+#about h1 {
+    font-size: clamp(2.6rem, 8vw, 5.75rem);
+    letter-spacing: -0.055em;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+#about p {
+    max-width: 32rem;
+    color: var(--cocoa);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--cinnamon);
+    --bs-btn-border-color: var(--cinnamon);
+    --bs-btn-hover-bg: #77301d;
+    --bs-btn-hover-border-color: #77301d;
+    --bs-btn-active-bg: #652717;
+    --bs-btn-active-border-color: #652717;
+    padding: 0.65rem 1.15rem;
+    font-weight: 650;
+}
+
+.activity-cards > .card {
+    --bs-primary-rgb: 229, 213, 197;
+    flex: 1;
+    min-width: 0;
+    background: var(--paper);
+    border-radius: 1rem;
+    box-shadow: 0 0.35rem 1rem rgb(47 28 22 / 7%);
+}
+
+.activity-cards .card-header {
+    --bs-primary-rgb: 105, 71, 59;
+    padding: 0.9rem 1rem;
+}
+
+.activity-cards .card-body {
+    color: var(--cocoa);
+}
+
+.menu-item {
+    width: 100%;
+    max-width: 100%;
+    height: clamp(9rem, 17vw, 13rem);
+    object-fit: contain;
+    padding: 0.5rem;
+}
+
+#carouselStacked {
+    padding: clamp(0.85rem, 3vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-radius: 1.5rem;
+    background: var(--paper);
+    box-shadow: 0 0.35rem 1rem rgb(47 28 22 / 7%);
+}
+
+#carouselStacked .carousel-item {
+    background: radial-gradient(ellipse at center, #fff1dc, #ead2b4);
+}
+
+#carouselStacked .carousel-item img {
+    height: clamp(12rem, 35vw, 24rem);
+    padding: 1rem;
+    object-fit: contain;
+}
+
+.gallery-caption {
+    padding: 0.75rem 1rem;
+    background: var(--espresso);
+    color: var(--paper);
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.gallery-arrow {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--espresso);
+    color: var(--paper);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.gallery-arrow:hover {
+    background: var(--cinnamon);
+}
+
+.gallery-arrow-prev {
+    left: 0.75rem;
+}
+
+.gallery-arrow-next {
+    right: 0.75rem;
+}
+
+.carousel-indicators.gallery-indicators {
+    position: static;
+    gap: 0.5rem;
+    margin: 0.75rem 0 0;
+}
+
+.gallery-indicators [data-bs-target] {
+    width: 2.5rem;
+    height: 0.35rem;
+    margin: 0;
+    border-radius: 1rem;
+    background-color: var(--cinnamon);
+}
+
+.menu-item-bg {
+    background: #f6e5cf;
+}
+
+#join {
+    padding: clamp(1rem, 4vw, 2.25rem);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+}
+
+#join form {
+    max-width: 32rem;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.form-control {
+    border-color: #ac8c7a;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #174fb3;
+    outline-offset: 3px;
+}
+
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+    outline-color: #fec74f;
+}
+
+@media (width < 600px) {
+    .activity-cards {
+        flex-direction: column;
+    }
+}

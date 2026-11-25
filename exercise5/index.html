@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Club Landing Page</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar bg-dark" data-bs-theme="dark" aria-label="Main navigation">
+            <div class="container-fluid px-3 club-nav">
+                <a class="navbar-brand fw-bold" href="#about">Campus Club</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Open navigation menu">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="offcanvas-header">
+                        <h2 class="offcanvas-title h5 mb-0" id="navbarDrawerLabel">Menu</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav club-links gap-2">
+                            <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+                            <li class="nav-item"><a class="nav-link text-white" href="#activities">Activities</a></li>
+                            <li class="nav-item"><a class="nav-link text-white" href="#join">Join</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <section id="about">
+            <h1>Campus Club</h1>
+            <p>Meet other students, learn how to make drinks, and help out at campus events.</p>
+            <a class="btn btn-primary" href="#join">Join Us</a>
+        </section>
+
+        <section id="activities" class="mt-5">
+            <h2>Activities</h2>
+            <div class="d-flex gap-3 activity-cards">
+                <article class="card border-primary">
+                    <h3 class="card-header fs-5 bg-primary text-white">Coffee Workshop</h3>
+                    <div class="card-body">
+                        <img src="coffee.png" alt="Coffee" class="img-fluid menu-item mx-auto d-block menu-item-bg rounded">
+                        <p class="mt-3 mb-0">Practice brewing coffee and compare different brewing methods.</p>
+                    </div>
+                </article>
+
+                <article class="card border-primary">
+                    <h3 class="card-header fs-5 bg-primary text-white">Milk Tea Tasting</h3>
+                    <div class="card-body">
+                        <img src="milktea.png" alt="Milk tea" class="img-fluid menu-item mx-auto d-block menu-item-bg rounded">
+                        <p class="mt-3 mb-0">Try different teas and toppings with other club members.</p>
+                    </div>
+                </article>
+
+                <article class="card border-primary">
+                    <h3 class="card-header fs-5 bg-primary text-white">Campus Juice Stand</h3>
+                    <div class="card-body">
+                        <img src="juice.png" alt="Orange juice" class="img-fluid menu-item mx-auto d-block menu-item-bg rounded">
+                        <p class="mt-3 mb-0">Help prepare and serve fresh juice at a campus event.</p>
+                    </div>
+                </article>
+            </div>
+            <div id="carouselStacked" class="carousel slide carousel-fade mt-4" aria-labelledby="carouselTitle">
+                <h3 id="carouselTitle" class="h4 mb-3">Drink Gallery</h3>
+                <div class="carousel-inner rounded-4">
+                    <div class="carousel-item active">
+                        <img src="coffee.png" class="d-block w-100" alt="Coffee">
+                        <div class="gallery-caption">Coffee Workshop</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="milktea.png" class="d-block w-100" alt="Milk tea">
+                        <div class="gallery-caption">Milk Tea Tasting</div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="juice.png" class="d-block w-100" alt="Orange juice">
+                        <div class="gallery-caption">Campus Juice Stand</div>
+                    </div>
+                    <button class="gallery-arrow gallery-arrow-prev" type="button"
+                        data-bs-target="#carouselStacked" data-bs-slide="prev" aria-label="Previous drink">
+                        <span aria-hidden="true">&lt;</span>
+                    </button>
+                    <button class="gallery-arrow gallery-arrow-next" type="button"
+                        data-bs-target="#carouselStacked" data-bs-slide="next" aria-label="Next drink">
+                        <span aria-hidden="true">&gt;</span>
+                    </button>
+                </div>
+                <div class="carousel-indicators gallery-indicators">
+                    <button type="button" data-bs-target="#carouselStacked" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Coffee Workshop"></button>
+                    <button type="button" data-bs-target="#carouselStacked" data-bs-slide-to="1" aria-label="Milk Tea Tasting"></button>
+                    <button type="button" data-bs-target="#carouselStacked" data-bs-slide-to="2" aria-label="Campus Juice Stand"></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="mt-5">
+            <h2>Join the Club</h2>
+            <form action="#join" method="get">
+                <div class="mb-3">
+                    <label class="form-label" for="full-name">Full name (required)</label>
+                    <input class="form-control" type="text" id="full-name" autocomplete="name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="email">Email address (required)</label>
+                    <input class="form-control" type="email" id="email" autocomplete="email" required>
+                </div>
+                <button class="btn btn-primary" type="submit">Submit registration</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-3">
+        <div class="container">Campus Club</div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const drawer = document.getElementById('navbarDrawer');
+        drawer.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                bootstrap.Offcanvas.getInstance(drawer)?.hide();
+            });
+        });
+    </script>
+</body>
+</html>
