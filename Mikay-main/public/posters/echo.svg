@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>ECHO PROTOCOL</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#110d37"/><stop offset="1" stop-color="#7248d4"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="120" cy="137" r="94" fill="#150e36" stroke="#9eefff" stroke-width="2"/>
+<circle cx="120" cy="137" r="77" fill="none" stroke="#fd78ec" stroke-width="5" stroke-dasharray="89 9 5 18"/>
+<circle cx="120" cy="137" r="60" fill="none" stroke="#9eefff" stroke-width="2" stroke-dasharray="3 6"/>
+<path stroke="#95fbff" stroke-width="5" stroke-linejoin="round" fill="none" d="M0 137H66L79 120 91 155 105 92 120 190 135 110 146 153 158 126 169 137H240"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">ECHO</text>
+<text x="120" y="313">PROTOCOL</text>
+</g>
+</svg>

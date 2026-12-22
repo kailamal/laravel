@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>RIVER OF LANTERNS</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#112139"/><stop offset="1" stop-color="#b84f48"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<path fill="#172640" d="M0 126L120 215 240 139V360H0Z"/><g transform="translate(30 65) scale(1)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g><g transform="translate(150 45) scale(0.6)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g><g transform="translate(95 120) scale(1.7)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g><g transform="translate(198 138) scale(0.85)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g><g transform="translate(50 190) scale(0.5)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g><g transform="translate(175 204) scale(0.4)"><circle r="35" fill="#ff9626" opacity=".18"/><path fill="#ffbd50" d="M-20 -25Q0 -34 20 -25L13 22H-13Z"/><ellipse cy="15" rx="10" ry="9" fill="#fff7a1"/></g>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">RIVER OF</text>
+<text x="120" y="313">LANTERNS</text>
+</g>
+</svg>

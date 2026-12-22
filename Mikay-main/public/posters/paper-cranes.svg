@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>A THOUSAND PAPER CRANES</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a72b50"/><stop offset="1" stop-color="#ffc7ad"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="119" cy="135" r="92" fill="#ffb89e"/><path fill="#fff9ea" d="M12 116L91 141 156 45 139 149 221 106 156 186 86 203 44 117Z"/><path fill="#c6485f" d="M86 203L91 141 156 45 119 157 156 186Z"/><path fill="#ffecda" d="M84 203L80 82 120 159Z"/><path fill="#86284e" d="M85 202L34 101 8 110 35 85Z"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">A THOUSAND</text>
+<text x="120" y="313">PAPER CRANES</text>
+</g>
+</svg>

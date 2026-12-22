@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>OUR SECOND SUMMER</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#2584a2"/><stop offset="1" stop-color="#ffde90"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="158" cy="120" r="62" fill="#ffecad"/><path fill="#138c97" d="M0 160H240V360H0Z"/><path fill="#fcd499" d="M0 204Q95 177 240 250V360H0Z"/><path stroke="#573038" stroke-width="5" d="M89 110L67 223"/><path fill="#ef604f" d="M7 115Q100 13 167 146Z"/><path fill="#fff6dc" d="M38 121Q85 49 128 138L104 133Q88 48 65 126Z"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">OUR SECOND</text>
+<text x="120" y="313">SUMMER</text>
+</g>
+</svg>

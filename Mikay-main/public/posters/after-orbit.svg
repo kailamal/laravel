@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>AFTER ORBIT</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#060e37"/><stop offset="1" stop-color="#7454af"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="119" cy="134" r="84" fill="#f29c71"/><path fill="#bf5171" d="M38 113Q100 145 196 101Q220 187 138 216Q54 228 38 113Z"/><ellipse cx="119" cy="134" rx="122" ry="21" transform="rotate(-24 119 134)" fill="none" stroke="#fff4cc" stroke-width="7"/><circle cx="192" cy="49" r="16" fill="#ffc08c"/><path fill="#162042" d="M0 225L46 197 135 240 197 202 240 209V360H0Z"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">AFTER</text>
+<text x="120" y="313">ORBIT</text>
+</g>
+</svg>

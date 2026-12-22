@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>THE LAST BEACON</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#081d33"/><stop offset="1" stop-color="#63c6ce"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<path fill="#fff3b9" opacity=".65" d="M150 92L0 24V141Z"/>
+<path fill="#f8ede0" d="M120 220L137 96H165L183 220Z"/>
+<path fill="#ce4138" d="M132 130H170L174 156H129Z"/>
+<path fill="#112030" d="M122 104H180V111H122ZM126 80L151 56 176 80Z"/>
+<rect x="137" y="81" width="28" height="22" fill="#ffe598"/>
+<path fill="#112030" d="M0 226L75 204 109 211 161 189 240 218V360H0Z"/>
+<path fill="#227493" d="M0 210Q48 240 96 217T240 227V300H0Z"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">THE LAST</text>
+<text x="120" y="313">BEACON</text>
+</g>
+</svg>

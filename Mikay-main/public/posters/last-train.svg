@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>LAST TRAIN TO BUSAN BAY</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#190f36"/><stop offset="1" stop-color="#fb474a"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<path fill="#361d42" d="M0 193V111H33V62H60V138H167V84H190V125H225V51H240V210Z"/><path fill="#100e27" d="M0 195H240V360H0Z"/><path stroke="#ff9152" stroke-width="5" d="M85 186L15 300M155 186L225 300"/><rect x="53" y="74" width="134" height="142" rx="27" fill="#10172c" stroke="#ffa361" stroke-width="4"/><rect x="63" y="99" width="114" height="58" rx="8" fill="#f36252"/><path stroke="#11152c" stroke-width="6" d="M120 95V159"/><g fill="#fff7ac"><circle cx="80" cy="183" r="10"/><circle cx="160" cy="183" r="10"/></g>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">LAST TRAIN</text>
+<text x="120" y="313">TO BUSAN BAY</text>
+</g>
+</svg>

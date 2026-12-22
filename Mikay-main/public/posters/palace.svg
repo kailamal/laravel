@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>THE HIDDEN PALACE</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bc3845"/><stop offset="1" stop-color="#ffc37d"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="120" cy="115" r="83" fill="#ffe8b6"/>
+<path fill="#9a3d39" d="M0 162L45 114 141 185 194 129 240 161V295H0Z"/>
+<g fill="#291d32"><path d="M120 34Q106 97 49 79Q68 104 120 102Q172 104 191 79Q134 97 120 34Z"/>
+<path d="M80 97H160V142H80ZM120 107Q78 157 12 129Q28 164 120 164Q212 164 228 129Q162 157 120 107ZM43 158H197V224H43ZM0 218H240V320H0Z"/></g>
+<path stroke="#ffc172" stroke-width="10" d="M99 105V124M120 105V122M141 105V124M66 170V211M89 170V211M151 170V211M174 170V211"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">THE HIDDEN</text>
+<text x="120" y="313">PALACE</text>
+</g>
+</svg>

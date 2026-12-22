@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 240 360">
+<title>THE MOON GATE</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#092741"/><stop offset="1" stop-color="#54d0c5"/></linearGradient>
+<linearGradient id="shade" x2="0" y2="1"><stop stop-color="#080e24" stop-opacity="0"/><stop offset=".75" stop-color="#080e24" stop-opacity=".93"/></linearGradient>
+</defs>
+<rect width="240" height="360" fill="url(#sky)"/>
+<circle cx="120" cy="136" r="88" fill="#ffe9be"/><path fill="#19787c" d="M0 178L56 120 120 191 170 138 240 179V280H0Z"/><path fill="#092238" d="M0 195Q65 235 118 202T240 194V360H0Z"/><circle cx="120" cy="150" r="95" stroke="#11243e" stroke-width="14" fill="none"/><path fill="#071827" d="M99 218L116 155H125L139 218Z"/><circle cx="120" cy="150" r="9" fill="#071827"/>
+<rect y="190" width="240" height="170" fill="url(#shade)"/>
+<g text-anchor="middle" fill="#fff6dc" font-family="Georgia, serif" font-size="26" font-weight="bold">
+<text x="120" y="281">THE MOON</text>
+<text x="120" y="313">GATE</text>
+</g>
+</svg>
